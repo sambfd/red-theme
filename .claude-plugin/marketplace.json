@@ -1,0 +1,11 @@
+{
+  "name": "red-theme",
+  "owner": { "name": "sambfd" },
+  "plugins": [
+    {
+      "name": "red-theme",
+      "source": "./",
+      "description": "Tiger red theme for Claude, with two full-body tigers drawn behind the conversation"
+    }
+  ]
+}
